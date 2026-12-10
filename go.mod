@@ -1,6 +1,6 @@
 module github.com/hashicorp/consul
 
-go 1.23.10
+go 1.26.0
 
 replace (
 	github.com/hashicorp/consul/api => ./api
@@ -117,7 +117,7 @@ require (
 	golang.org/x/net v0.38.0
 	golang.org/x/oauth2 v0.28.0
 	golang.org/x/sync v0.15.0
-	golang.org/x/sys v0.31.0
+	golang.org/x/sys v0.51.0
 	golang.org/x/time v0.11.0
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20240823204242-4ba0660f739c
 	google.golang.org/grpc v1.65.0
